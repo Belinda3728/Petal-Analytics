@@ -80,6 +80,3 @@ compute inside a database, Python to compute in a data pipeline.
 - Anomaly detection on line items vs prior periods
 - Industry benchmarking
 
----
-
-*Part of [Petal Studio](https://petalstudiohq.com), a suite of independent web apps.*

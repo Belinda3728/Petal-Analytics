@@ -1,0 +1,10 @@
+account,category,FY2024,FY2025
+Cash at bank,current_asset,42000,31000
+Accounts receivable,current_asset,58000,74000
+Inventory,current_asset,63000,81000
+Equipment,non_current_asset,120000,132000
+Accounts payable,current_liability,47000,69000
+Short-term loan,current_liability,25000,38000
+Bank loan,non_current_liability,90000,102000
+Share capital,equity,80000,80000
+Retained earnings,equity,41000,29000
